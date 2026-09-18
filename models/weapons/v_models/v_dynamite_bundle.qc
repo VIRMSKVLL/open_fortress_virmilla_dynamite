@@ -18,7 +18,7 @@ $contents "solid"
 
 $illumposition 0 0 0 "illumpos"
 
-$cdmaterials "models\virmilla"
+$cdmaterials "virmilla"
 
 $attachment "muzzle" "weapon_bone_muzzle" 0 0 0 rotate 90 60 0
 

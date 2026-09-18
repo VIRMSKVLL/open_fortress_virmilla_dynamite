@@ -20,7 +20,7 @@ $contents "solid"
 
 $illumposition -0.165 -0.823 5.293
 
-$cdmaterials "models\virmilla"
+$cdmaterials "virmilla"
 
 $attachment "weapon_bone" "weapon_bone" 0 0 0 rotate 0 0 0
 $attachment "weapon_bone_l" "weapon_bone_l" 0 0 0 rotate 0 0 0
@@ -42,3 +42,14 @@ $sequence "idle" {
 	fadeout 0.2
 	fps 30
 }
+
+$collisionmodel "w_dynamite_physics.smd"
+{
+	$mass 6.067674
+	$inertia 1
+	$damping 0
+	$rotdamping 0
+	$rootbone " "
+
+}
+
