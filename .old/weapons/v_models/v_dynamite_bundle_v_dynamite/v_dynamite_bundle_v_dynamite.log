@@ -1,0 +1,67 @@
+qdir:    "z:\home\virm\.local\share\steam\steamapps\sourcemods\open_fortress\custom\dm_bazaar\raw_models\weapons\v_models\v_dynamite_bundle_v_dynamite\"
+gamedir: "Z:\home\virm\.local\share\Steam\steamapps\sourcemods\open_fortress\"
+g_path:  "Z:\home\virm\.local\share\Steam\steamapps\sourcemods\open_fortress\custom\dm_bazaar\raw_models\weapons\v_models\v_dynamite_bundle_v_dynamite\v_dynamite_bundle_v_dynamite.qc"
+Building binary model files...
+Working on "v_dynamite_bundle_v_dynamite.qc"
+SMD MODEL v_dynamite_bundle_v_dynamite.smd
+SMD MODEL anims/idle.smd
+---------------------
+writing Z:\home\virm\.local\share\Steam\steamapps\sourcemods\open_fortress\models/weapons/v_models/v_dynamite_bundle_v_dynamite.mdl:
+bones         1532 bytes (3)
+animations     104 bytes (1 anims) (1 frames) [0:00]
+sequences      228 bytes (1 seq) 
+ik/pose        164 bytes
+eyeballs         0 bytes (0 eyeballs)
+flexes           0 bytes (0 flexes)
+textures       136 bytes
+keyvalues        0 bytes
+bone transforms      472 bytes
+bone flex driver       0 bytes
+collision        0 bytes
+total         3044
+---------------------
+writing Z:\home\virm\.local\share\Steam\steamapps\sourcemods\open_fortress\models/weapons/v_models/v_dynamite_bundle_v_dynamite.vvd:
+vertices     45936 bytes (957 vertices)
+tangents     15312 bytes (957 vertices)
+total        61312 bytes
+---------------------
+Generating optimized mesh "Z:\home\virm\.local\share\Steam\steamapps\sourcemods\open_fortress\models/weapons/v_models/v_dynamite_bundle_v_dynamite.sw.vtx":
+body parts:         8 bytes
+models:            20 bytes
+model LODs:        12 bytes
+meshes:            18 bytes
+strip groups:      50 bytes
+strips:            54 bytes
+verts:           8559 bytes
+indices:         5160 bytes
+bone changes:       8 bytes
+everything:     13913 bytes
+---------------------
+Generating optimized mesh "Z:\home\virm\.local\share\Steam\steamapps\sourcemods\open_fortress\models/weapons/v_models/v_dynamite_bundle_v_dynamite.dx80.vtx":
+body parts:         8 bytes
+models:            20 bytes
+model LODs:        12 bytes
+meshes:            18 bytes
+strip groups:      50 bytes
+strips:            54 bytes
+verts:           8559 bytes
+indices:         5160 bytes
+bone changes:      32 bytes
+everything:     13937 bytes
+---------------------
+Generating optimized mesh "Z:\home\virm\.local\share\Steam\steamapps\sourcemods\open_fortress\models/weapons/v_models/v_dynamite_bundle_v_dynamite.dx90.vtx":
+body parts:         8 bytes
+models:            20 bytes
+model LODs:        12 bytes
+meshes:            18 bytes
+strip groups:      50 bytes
+strips:            54 bytes
+verts:           8559 bytes
+indices:         5160 bytes
+bone changes:      32 bytes
+everything:     13937 bytes
+
+Completed "v_dynamite_bundle_v_dynamite.qc"
+
+
+
